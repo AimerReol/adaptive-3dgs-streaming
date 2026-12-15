@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-3dgs-streaming"
+version = "0.2.0"
+description = "Saliency-aware tiling and meta-learning for adaptive 3D Gaussian video streaming"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "Pillow>=10"]
+
+[project.optional-dependencies]
+train = ["torch>=2.4,<3"]
+
+[project.scripts]
+adaptive-3dgs = "adaptive_3dgs.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["adaptive_3dgs*"]
